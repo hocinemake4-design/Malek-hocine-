@@ -1,0 +1,6 @@
+{
+  "name": "Nous Deux",
+  "description": "Album et journal de couple pour partager vos photos, souvenirs, lettres et dates clés en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

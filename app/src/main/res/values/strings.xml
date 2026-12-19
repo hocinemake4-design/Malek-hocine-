@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Nous Deux</string>
+
+    <!-- Navigation -->
+    <string name="nav_moments">Moments</string>
+    <string name="nav_gallery">Galerie</string>
+    <string name="nav_notebook">Carnet</string>
+    <string name="nav_couple">Nous</string>
+
+    <!-- Hero & Sync Status -->
+    <string name="hero_days_together">%1$d jours ensemble</string>
+    <string name="hero_memories_count">%1$d souvenirs</string>
+    <string name="hero_banner_cd">Photo de couple au coucher du soleil</string>
+    <string name="sync_mode_local_badge">Mode local</string>
+    <string name="sync_card_title">Synchronisation en temps réel</string>
+    <string name="sync_card_status_local">Mode local actif (cet appareil uniquement)</string>
+    <string name="sync_card_description">Vos photos, souvenirs, mots doux et dates sont enregistrés sur cet appareil. La synchronisation partagée en temps réel entre deux téléphones nécessite Firebase.</string>
+
+    <!-- Moments Feed -->
+    <string name="filter_all">Tous</string>
+    <string name="filter_favorites">Favoris</string>
+    <string name="category_trip">Voyages</string>
+    <string name="category_daily">Quotidien</string>
+    <string name="category_outing">Sorties</string>
+    <string name="category_celebration">Fêtes</string>
+    <string name="action_add_memory">Souvenir</string>
+    <string name="action_add_memory_cd">Ajouter un souvenir</string>
+    <string name="empty_memories_title">Aucun souvenir ici</string>
+    <string name="empty_memories_subtitle">Ajoutez votre première photo ou changez de filtre pour retrouver vos instants.</string>
+    <string name="cd_toggle_favorite">Ajouter ou retirer des favoris</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_edit">Modifier</string>
+    <string name="cd_delete">Supprimer</string>
+    <string name="cd_share">Partager</string>
+    <string name="cd_close">Fermer</string>
+
+    <!-- Memory Editor -->
+    <string name="editor_new_memory">Nouveau souvenir</string>
+    <string name="editor_edit_memory">Modifier le souvenir</string>
+    <string name="editor_pick_photo">Choisir une photo</string>
+    <string name="editor_change_photo">Changer la photo</string>
+    <string name="editor_title_label">Titre du souvenir</string>
+    <string name="editor_title_placeholder">Ex. Matin calme à Montmartre</string>
+    <string name="editor_location_label">Lieu (optionnel)</string>
+    <string name="editor_location_placeholder">Ex. Paris, 18e</string>
+    <string name="editor_date_label">Date</string>
+    <string name="editor_category_label">Catégorie</string>
+    <string name="editor_author_label">Ajouté par</string>
+    <string name="editor_story_label">Notre histoire</string>
+    <string name="editor_story_placeholder">Racontez ce que vous avez ressenti à cet instant…</string>
+    <string name="editor_save">Enregistrer</string>
+    <string name="editor_cancel">Annuler</string>
+    <string name="editor_error_title_required">Veuillez donner un titre à ce souvenir.</string>
+
+    <!-- Memory Detail -->
+    <string name="detail_notes_title">Petits mots</string>
+    <string name="detail_notes_empty">Soyez le premier à laisser un mot sur ce souvenir.</string>
+    <string name="detail_note_placeholder">Écrire un petit mot…</string>
+    <string name="detail_send_note_cd">Envoyer le petit mot</string>
+    <string name="detail_delete_title">Supprimer ce souvenir ?</string>
+    <string name="detail_delete_message">Cette action retirera définitivement ce souvenir et ses petits mots de votre album local.</string>
+    <string name="action_confirm_delete">Supprimer</string>
+    <string name="share_memory_template">%1$s (%2$s)\n%3$s\n\n%4$s\n— %5$s</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">Galerie photo</string>
+    <string name="gallery_filter_all">Toutes</string>
+    <string name="gallery_filter_favorites">Favoris</string>
+    <string name="gallery_empty_title">Aucune photo pour le moment</string>
+    <string name="gallery_empty_subtitle">Les photos ajoutées à vos souvenirs apparaîtront ici en plein écran.</string>
+    <string name="gallery_open_memory">Voir le souvenir</string>
+
+    <!-- Notebook (Carnet) -->
+    <string name="notebook_title">Notre carnet</string>
+    <string name="notebook_tab_notes">Mots doux</string>
+    <string name="notebook_tab_milestones">Dates clés</string>
+    <string name="notebook_tab_wishes">Nos envies</string>
+
+    <string name="note_add">Nouveau mot</string>
+    <string name="note_edit">Modifier le mot</string>
+    <string name="note_placeholder">Écrivez un message tendre, une blague privée ou un merci…</string>
+    <string name="note_empty_title">Aucun mot doux</string>
+    <string name="note_empty_subtitle">Laissez une petite pensée pour illuminer la journée de votre moitié.</string>
+    <string name="note_pinned">Épinglé</string>
+    <string name="note_pin_cd">Épingler ce mot doux</string>
+
+    <string name="milestone_add">Nouvelle date</string>
+    <string name="milestone_title_label">Événement</string>
+    <string name="milestone_title_placeholder">Ex. Notre anniversaire, Voyage à Lisbonne…</string>
+    <string name="milestone_empty_title">Aucune date clé</string>
+    <string name="milestone_empty_subtitle">Gardez le compte à rebours de vos prochains grands moments.</string>
+    <string name="milestone_today">Aujourd’hui !</string>
+    <string name="milestone_days_left">Dans %1$d jours</string>
+    <string name="milestone_day_left">Demain</string>
+    <string name="milestone_days_ago">Il y a %1$d jours</string>
+    <string name="milestone_yesterday">Hier</string>
+    <string name="milestone_recurring">Chaque année</string>
+
+    <string name="wish_add">Nouvelle envie</string>
+    <string name="wish_title_label">Notre rêve / idée</string>
+    <string name="wish_title_placeholder">Ex. Voir les aurores boréales</string>
+    <string name="wish_category_travel">Voyage</string>
+    <string name="wish_category_food">Table</string>
+    <string name="wish_category_home">Maison</string>
+    <string name="wish_category_adventure">Aventure</string>
+    <string name="wish_progress">%1$d / %2$d réalisées</string>
+    <string name="wish_empty_title">Liste d’envies vide</string>
+    <string name="wish_empty_subtitle">Notez les voyages, dîners et aventures que vous voulez vivre ensemble.</string>
+
+    <!-- Couple Profile -->
+    <string name="couple_title">Notre espace</string>
+    <string name="couple_edit_profile">Modifier nos prénoms &amp; date</string>
+    <string name="couple_partner1_label">Prénom 1</string>
+    <string name="couple_partner2_label">Prénom 2</string>
+    <string name="couple_tagline_label">Notre phrase</string>
+    <string name="couple_anniversary_label">Ensemble depuis le</string>
+    <string name="couple_stats_memories">Souvenirs</string>
+    <string name="couple_stats_photos">Photos</string>
+    <string name="couple_stats_notes">Mots doux</string>
+    <string name="couple_stats_wishes">Envies faites</string>
+    <string name="couple_share_summary">Partager notre résumé</string>
+    <string name="couple_share_summary_text">%1$s &amp; %2$s — %3$d jours ensemble ♥\n%4$d souvenirs précieux, %5$d photos et %6$d envies réalisées.\nCréé avec Nous Deux.</string>
+    <string name="saved_toast">Enregistré avec soin</string>
+    <string name="deleted_toast">Supprimé</string>
+    <string name="pick_date">Choisir une date</string>
+    <string name="ok">OK</string>
+</resources>
